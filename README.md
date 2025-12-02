@@ -1,219 +1,139 @@
-This is a repo for [basechain](https://www.base.org/) tutorial for new developers.
+# Base Blockchain Development Tutorial
 
-Assumption:
-- Basic JavaScript/TypeScript + React.
-- New to blockchain, not to coding.
+This repository contains a comprehensive 10-session curriculum for developers who want to learn Base blockchain development.
 
-## Session 1 – What is Base & Onchain Development (High-Level)
+## Prerequisites
 
-### Goals
-- Understand what Base is (Ethereum L2 using Optimism OP Stack). ￼
-- Understand the difference between L1 vs L2, and why building on Base.
-- Get a mental model of the onchain development flow on Base (client-side vs smart contracts). ￼
+- **Required**: Solid foundation in JavaScript/TypeScript and React
+- **Required**: Experience with Node.js and npm/package managers
+- **Required**: Familiarity with Git and version control
+- **No blockchain experience needed** – we'll start from the fundamentals
 
-### Content
-- Base overview: fast, low-cost, EVM-compatible L2 built by Coinbase. ￼
-- The “development flow” page: client-side development with OnchainKit vs smart contract development with Hardhat/Foundry. ￼
-- Conceptual topics:
-- Ethereum accounts, transactions, gas, EVM basics.
-- Testnets vs mainnet, Base mainnet vs Base Sepolia.
-- Walkthrough of Base Learn curriculum structure so they know the path: onchain concepts, Solidity, tokens, and onchain app hooks. ￼
+## What You'll Build
 
-### Hands-on
-- Install VS Code (or cursor, preferred IDE), Node.js (LTS), Git.
-- Create a Coinbase or other EVM wallet; add Base and Base Sepolia networks.
-- Apply the test tokens from Sepolia networks.
+By the end of this course, you'll be able to:
+- Understand Base as an Ethereum Layer 2 and its advantages
+- Write, test, and deploy smart contracts using Solidity and Foundry
+- Create ERC-20 tokens and ERC-721 NFTs
+- Build full-stack onchain applications with OnchainKit, Next.js, and Wagmi
+- Implement wallet connections, gas sponsorship, and onchain identity features
+- Ship a complete dApp on Base testnet (and optionally mainnet)
 
-## Session 2 – Ethereum & EVM Fundamentals (Base Learn)
+## Course Sessions
 
-### Goals
-- Learn the fundamental concepts needed to write smart contracts on Base.
-- Get comfortable with the Base Learn structure. ￼
+### Part 1: Blockchain Fundamentals & Smart Contracts (Sessions 1-6)
 
-### Content
-From the Base Learn topics list: ￼
-- Ethereum applications & typical dApps.
-- Gas usage in Ethereum transactions.
-- EVM diagram and how bytecode executes.
-- Test networks, deployment to Base Sepolia.
-- Hello World contract & basic types.
+1. **[Session 1 – What is Base & Onchain Development](session1-what-is-base-onchain-development.md)**
+   - Understanding Base as an Ethereum Layer 2
+   - L1 vs L2 architecture and benefits
+   - Setting up your development environment and wallet
+   - Getting testnet funds
 
-### Hands-on
-- Work through Base Learn intro modules:
-- Hello World + Basic Types.
-- Test networks + deployment to Base Sepolia.
+2. **[Session 2 – Ethereum & EVM Fundamentals](session2-ethereum-evm-fundamentals.md)**
+   - How the Ethereum Virtual Machine works
+   - Gas and transaction economics
+   - Writing and deploying your first smart contract
+   - Introduction to Remix IDE
 
-## Session 3 – Setting Up Dev Environment (Foundry / Hardhat + Base RPC)
+3. **[Session 3 – Setting Up Professional Dev Environment](session3-dev-environment-foundry.md)**
+   - Installing and configuring Foundry
+   - Setting up Base RPC endpoints
+   - Environment security best practices
+   - Project structure and workflow
 
-### Goals
-- Set up a professional dev environment for contract development on Base.
-- Connect to Base RPC endpoints.
+4. **[Session 4 – Solidity Basics I](session4-solidity-basics-1.md)**
+   - Contract structure and syntax
+   - Storage, memory, and calldata
+   - Data structures: arrays and mappings
+   - Building and testing a Counter contract
 
-### Content
-- Development with Foundry or Hardhat on Base (both are covered in Base Learn). ￼
-- How to configure Base RPC URLs and fund a deployer account.
+5. **[Session 5 – Solidity Basics II](session5-solidity-basics-2.md)**
+   - Events and custom errors
+   - Function modifiers and inheritance
+   - Access control patterns
+   - Deploying and verifying contracts on Base Sepolia
 
-### Hands-on (Foundry-focused, as per Base’s “Build an App” guide) ￼
-- Install Foundry:
-- curl -L https://foundry.paradigm.xyz | bash
-- foundryup
-- Create contracts folder and init Foundry project.
-- Create .env with:
-- BASE_RPC_URL=https://mainnet.base.org
-- BASE_SEPOLIA_RPC_URL=https://sepolia.base.org
-- Load env and test forge test.
-- Optional: set up a node provider (Alchemy, Chainstack, etc.) for Base. ￼
+6. **[Session 6 – Token Development](session6-token-development.md)**
+   - ERC-20 fungible tokens
+   - ERC-721 NFTs
+   - Using OpenZeppelin contracts
+   - Token economics on Base
 
-## Session 4 – Solidity Basics I (Contracts, Storage, Control Flow)
+### Part 2: Frontend Development & Advanced Features (Sessions 7-9)
 
-### Goals
-- Understand basic Solidity syntax and contract structure.
-- Learn how state and storage work.
+7. **[Session 7 – Frontend: Bootstrapping with OnchainKit](session7-frontend-onchainkit.md)**
+   - Understanding OnchainKit and the Base frontend stack
+   - Creating a Next.js onchain app
+   - Wagmi + Viem configuration
+   - Wallet connection setup
 
-### Content (aligned with Base Learn’s Solidity topics): ￼
-- Introduction to Solidity & contract structure.
-- State variables, functions, visibility, and mutability.
-- Control structures (if/else, loops).
-- Storage vs memory vs calldata.
-- Arrays & mappings as core data structures.
+8. **[Session 8 – Connecting Frontend to Contracts](session8-connecting-frontend-to-contracts.md)**
+   - Reading from contracts with `useReadContract`
+   - Writing to contracts with `useWriteContract`
+   - Transaction state handling
+   - Building a complete Counter UI
 
-### Hands-on
-- Implement a simple Counter contract in contracts/src/Counter.sol.
-- Write Foundry tests:
-- Test increment / decrement.
-- Test initial state.
-- Run forge test and reason about gas.
+9. **[Session 9 – Identity, Paymaster & Growth](session9-identity-paymaster-growth.md)**
+   - Implementing Basenames for onchain identity
+   - Understanding Smart Wallets and account abstraction
+   - Gas sponsorship with Paymaster
+   - Growing your app in the Base ecosystem
 
-## Session 5 – Solidity Basics II (Structs, Inheritance, Errors, Events)
+### Part 3: Capstone Project (Session 10)
 
-### Goals
-- Learn more advanced Solidity constructs used in real dApps.
+10. **[Session 10 – Capstone: Ship a Real Base dApp](session10-capstone-project.md)**
+    - Building a complete production-ready dApp
+    - Project ideas and requirements
+    - Implementation phases
+    - Deployment and documentation
 
-### Content (again mirroring Base Learn structure): ￼
-- Structs and how to model more complex data.
-- Inheritance and abstract contracts.
-- Function modifiers and access control patterns.
-- Events and logging.
-- Errors and revert patterns (custom errors, require/assert).
+## Course Structure
 
-### Hands-on
-- Extend the Counter to:
-- Emit events on increment/decrement.
-- Use modifiers for access control.
-- Use custom errors for invalid operations.
-- Deploy to Base Sepolia with Foundry:
-- forge script + forge create using your Base Sepolia RPC.
-- Verify on Basescan using the relevant guide. ￼
+Each session includes:
+- **Goals**: Clear learning objectives
+- **Content**: Conceptual explanations and technical details
+- **Hands-on**: Step-by-step exercises and code examples
+- **Verification**: Checkpoints to ensure understanding
 
-## Session 6 – Token Development on Base (ERC-20 / ERC-721)
+## Recommended Timeline
 
-### Goals
-- Understand token standards and how to deploy them on Base.
-- Build one fungible token and one NFT.
+- **Beginner pace**: 2 sessions per week (5 weeks total)
+- **Intermediate pace**: 3-4 sessions per week (2.5-3 weeks total)
+- **Intensive pace**: 2 sessions per day (1 week total)
 
-### Content (from Token Development in Base Learn): ￼
-- Token basics: ERC-20 vs ERC-721.
-- Minimal tokens vs fully featured implementations.
-- Practical use cases on Base (DeFi, NFTs, social tokens).
+## Additional Resources
 
-### Hands-on
-- Implement an ERC-20 token:
-- Name, symbol, initial supply.
-- Mint to deployer.
-- Implement an ERC-721 NFT:
-- Simple metadata (tokenURI).
-- Deploy both to Base Sepolia.
-- Verify via Basescan guides.
+- [Base Official Documentation](https://docs.base.org/)
+- [Base Learn](https://docs.base.org/base-learn/docs/welcome)
+- [OnchainKit Documentation](https://onchainkit.xyz/)
+- [Foundry Book](https://book.getfoundry.sh/)
+- [OpenZeppelin Contracts](https://docs.openzeppelin.com/contracts)
+- [Wagmi Documentation](https://wagmi.sh/)
 
-## Session 7 – Frontend: Bootstrapping with OnchainKit
+## Community & Support
 
-### Goals
-- Create a fully working onchain web app front end on Base using OnchainKit.
-- Get comfortable with Next.js + Wagmi + Viem stack as preconfigured in the quickstart. ￼
+- [Base Discord](https://discord.gg/buildonbase)
+- [Base GitHub](https://github.com/base-org)
+- [Base Ecosystem](https://base.org/ecosystem)
+- [Base Twitter/X](https://twitter.com/base)
 
-### Content
-- What OnchainKit is and why Base recommends it for client-side dev: React components + TypeScript utilities for onchain UIs. ￼
-- Overview of the quickstart:
-- npx create-onchain
-- Mini app vs traditional web app.
-- CDP API key integration for wallets & Paymaster. ￼
+## Getting Help
 
-### Hands-on
-- Run:
-- npx create-onchain
-- choose project name, answer CLI questions.
-- Install deps and run dev server:
-- npm install
-- npm run dev
-- Explore generated project:
-- Next.js app router.
-- OnchainKit provider setup.
-- Wagmi + Viem Base configuration. ￼
+If you get stuck:
+1. Review the session materials and code examples
+2. Check the official documentation links
+3. Search for similar issues on GitHub or Stack Overflow
+4. Ask questions in the Base Discord community
+5. Consult with classmates or peers
 
-## Session 8 – Connecting Frontend to Contracts (Hooks & Wallets)
+## Contributing
 
-### Goals
-- Interact with Base contracts from OnchainKit front end.
-- Learn the key hooks from Base Learn / OnchainKit docs. ￼
+Found an issue or have suggestions for improving this curriculum? Please open an issue or submit a pull request!
 
-### Content
-- Wallet connectors and useAccount hook to get connected address. ￼
-- useReadContract for reading onchain state (e.g., balanceOf, totalSupply). ￼
-- useWriteContract and useSimulateContract for sending transactions, with pre-simulation. ￼
-- Handling loading/error/tx status UX.
+## License
 
-### Hands-on
-- Add a page in the OnchainKit app that:
-- Connects wallet.
-- Reads Counter value from Base Sepolia.
-- Allows increment/decrement via buttons.
-- Shows tx pending/success/error states.
+This curriculum is open source and available for educational purposes.
 
-## Session 9 – Identity, Paymaster & Growth Ecosystem (Optional but Powerful)
+---
 
-### Goals
-- Learn how to go beyond raw wallets: identity and gas sponsorship.
-- Understand how Base + CDP fit together. ￼
-
-### Content
-- Basenames and onchain identity for friendlier UX. ￼
-- Base Account & CDP Embedded Wallets:
-- Serving existing Base users + new users with email/social login. ￼
-- Paymaster concepts: sponsoring gas so users don’t need ETH upfront (explained in Base docs & CDP docs). ￼
-- Data-driven growth & getting featured in Base app ecosystems. ￼
-
-### Hands-on (pick 1–2 depending on time)
-- Integrate Basenames or profile display in your app.
-- Configure CDP Embedded Wallet in dev environment (test keys).
-- Add a simple Paymaster-style flow (even if mock/partial) to show how gas could be sponsored.
-
-## Session 10 – Capstone: Ship a Real Base dApp
-
-### Goals
-- Put everything together into a small but real onchain app.
-- Deploy to Base Sepolia and optionally Base mainnet.
-
-### Capstone Ideas
-- “Onchain Tally / Poll” dApp (similar to the Base docs example): users vote, results stored onchain. ￼
-- Simple crowdfunding vault.
-- An ERC-20 + front end dashboard (mint + transfer).
-- Simple NFT minter with gallery UI.
-
-### Requirements
-- At least one smart contract deployed on Base Sepolia.
-- Frontend built with OnchainKit using:
-- Wallet connect.
-- useReadContract & useWriteContract.
-- Clear UX for:
-- Connecting wallet.
-- Performing at least one contract write.
-- Seeing transaction status on Base.
-
-### Stretch Goals
-- Deploy to Base mainnet with small amounts.
-- Verify contracts on Basescan.
-- Add Paymaster integration so users don’t need to pay gas in ETH.
-- Document the project in a short README with links to:
-- Deployed contract addresses.
-- Frontend URL.
-- Screenshots.
+**Ready to start?** Begin with [Session 1: What is Base & Onchain Development →](session1-what-is-base-onchain-development.md)
